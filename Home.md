@@ -1,5 +1,5 @@
-Welcome to the BlackWidow wiki!
+# Welcome to BlackWidow
 
-Please see the sidebar for any pages which may interest you.
+BlackWidow is a security solution for Minecraft. Learn more [here](https://github.com/ArcanePlugins/BlackWidow/blob/master/README.md).
 
-Feel free to contribute documentation to this Wiki.
+Please navigate to a page on the sidebar if you wish to read the documentation.
