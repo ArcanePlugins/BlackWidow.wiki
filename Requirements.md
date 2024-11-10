@@ -23,8 +23,8 @@ This page describes the compatibility requirements to run BlackWidow.
 
 * **"Will you support older Minecraft or Java versions?"**
 
-  Highly unlikely, read elaboration here.
+  Highly unlikely, read elaboration [here](https://github.com/ArcanePlugins/BlackWidow/wiki/Frequently-Asked-Questions#will-you-support-older-minecraft-or-java-versions).
 
 * **"Will you support BungeeCord, Velocity, Sponge, etc?"**
 
-  Likely, read elaboration here.
+  Likely, read elaboration [here](https://github.com/ArcanePlugins/BlackWidow/wiki/Frequently-Asked-Questions#will-you-support-bungeecord-velocity-sponge-etc).
