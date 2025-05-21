@@ -7,8 +7,8 @@ This page describes the compatibility requirements to run BlackWidow.
 
 | Server Software | Supported Versions | Compatible Versions | Minimum Java Version | Notes |
 | --- | --- | --- | --- | --- |
-| PaperMC | MC 1.21.3, 1.21.4 | MC 1.21.x | Java 21 | |
-| SpigotMC | MC 1.21.3, 1.21.4 | MC 1.21.x | Java 21 | No Paper API!¹ |
+| PaperMC | MC 1.21.5 | MC 1.21.x | Java 21 | |
+| SpigotMC | MC 1.21.5 | MC 1.21.x | Java 21 | No Paper API!¹ |
 
 > [!IMPORTANT]
 > Keep your software up-to-date. For instance, if you're experiencing issues on an old Paper build, we'll ask you to try with the latest.
