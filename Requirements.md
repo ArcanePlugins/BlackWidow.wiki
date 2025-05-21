@@ -1,9 +1,14 @@
 > [!NOTE]  
-> This page is accurate as of `BlackWidow v1.0.0`.
+> This page is accurate as of `BlackWidow v1.1.7`.
 
 This page describes the compatibility requirements to run BlackWidow.
 
 ## Compatibility Table
+
+> [!WARNING]
+> 'Supported' means we offer to assist fixing issues caused by BlackWidow on listed MC server versions. Other versions may have reduced or no support.
+>
+> 'Compatible' means the plugin should run fine on these versions, even if not necessarily 'Supported' by the team.
 
 | Server Software | Supported Versions | Compatible Versions | Minimum Java Version | Notes |
 | --- | --- | --- | --- | --- |
